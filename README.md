@@ -21,33 +21,24 @@
 </p>
 
 <p align="center">
-  <b>KAM AI</b>, web sitelerini ve sunucuları ağ katmanından uygulama katmanına kadar uçtan uca koruyan,<br/>
+  <b>KAM AI</b>, web sitelerini ve sunucuları uçtan uca koruyan,<br/>
   yapay zekâ destekli, yerli ve otonom bir <b>WAF, DDoS koruması ve tehdit istihbaratı</b> platformudur.
 </p>
 
 <table align="center">
   <tr>
-    <td>⚡ <b>L3/L4 DDoS Kalkanı</b><br/><sub>eBPF/XDP ile çekirdek seviyesinde engelleme</sub></td>
-    <td>🧱 <b>Hibrit WAF</b><br/><sub>OWASP CRS v4 + özel kurallar, canlı güncelleme</sub></td>
+    <td>⚡ <b>DDoS Kalkanı</b><br/><sub>Saldırıyı sunucuya ulaşmadan durdurur</sub></td>
+    <td>🧱 <b>Akıllı Güvenlik Duvarı</b><br/><sub>Sürekli güncellenen saldırı kuralları</sub></td>
   </tr>
   <tr>
-    <td>🤖 <b>Akıllı Bot Koruması</b><br/><sub>Proof-of-Work doğrulama ile bot ayıklama</sub></td>
+    <td>🤖 <b>Bot Koruması</b><br/><sub>Gerçek ziyaretçiyi bottan ayırır</sub></td>
     <td>🧠 <b>Yapay Zekâ ile Yama Önerisi</b><br/><sub>Saldırıyı durdurur, açığa özel çözüm üretir</sub></td>
   </tr>
   <tr>
-    <td>🔐 <b>Kuantum Sonrası TLS</b><br/><sub>Otomatik SSL sertifikası yönetimi</sub></td>
+    <td>🔐 <b>Otomatik SSL</b><br/><sub>Sertifikalar kendiliğinden yenilenir</sub></td>
     <td>🏢 <b>Ajanslar İçin Tek Panel</b><br/><sub>Birden çok alan adını tek yerden yönetin</sub></td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/eBPF%2FXDP-FF6600?style=flat-square&logo=linux&logoColor=white"/>
-</p>
 
 <p align="center">
   <a href="https://kamshield.com.tr">
