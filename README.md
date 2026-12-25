@@ -75,4 +75,22 @@ class Ben:
   </picture>
 </p>
 
+### 🔐 Kimsin Sen?
+
+```console
+$ whoami
+dXl1bXN1eg
+
+$ cat .sır
+naW\Zjd'eCkZ3#[xV<|S~]7.g-Y@fp9^q2sDc{PB[`z|3Fc
+
+$ cat .ipucu
+47 → ⇄ → 85 → ⊕
+anahtar, kalkanın adında saklı.
+```
+
+<p align="center"><sub>🏆 Çözenler: <b>0</b> &nbsp;·&nbsp; Çözdüysen bul beni.</sub></p>
+
+<!-- burada bir şey yok. gerçekten. -->
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
